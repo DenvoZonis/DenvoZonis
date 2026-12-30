@@ -14,9 +14,21 @@
 
 ## 贡献过的项目
 
+<!-- pr & issue -->
+
+- [hitode](https://github.com/hitode-project/hitode)
+
+<!-- pr -->
+
 - [Hexo-theme-redefine](https://github.com/EvanNotFound/hexo-theme-redefine)
 
 - [starlight-theme-md3](https://github.com/Axiaobo7788/starlight-material-design-theme)
+
+<!-- issue -->
+
+- [meo-enhanced](https://github.com/huangko555/meo-enhanced)
+
+- [EchoMusic](https://github.com/hoowhoami/EchoMusic)
 
 ---
 
